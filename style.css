@@ -1,0 +1,94 @@
+. {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: arial, sans-serif;
+    background: #07152e;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #050d1c;
+}
+
+header h2 {
+    color: #00aaff;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #00aaff;
+}
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #07152e, #004b80)
+}
+
+.hero {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #00aaff;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #00aaff;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.food {
+    display: inline-block;
+    background: #102544;
+    padding: 25px;
+    margin: 12px;
+    width: 220px;
+    border-radius: 12px;
+}
+
+.food h3 {
+    margin-bottom: 12px;
+}
+
+.food p {
+    color: #00aaff;
+    font-weight: bold;
+}
+
+footer {
+    background: #050d1c;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
